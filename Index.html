@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assala | Portfolio</title>
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" />
+  <link rel="stylesheet" href="portf.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <h1 class="nav__brand">Assala Portfolio</h1>
+      <ul class="nav__menu">
+        <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+        <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="home section">
+    <div class="home__bg" data-background="https://images.unsplash.com/photo-1650969553467-99e381c4097f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687"></div>
+    <div class="home__overlay"></div>
+    <div class="home__inner">
+      <p class="home__eyebrow">Hi, I’m</p>
+      <h1 class="home__title">Assala <span class="accent">Musallam</span></h1>
+      <p class="home__subtitle">Software Engineer Student</p>
+      <a class="home__cta btn" href="#projects">See my Projects</a>
+    </div>
+  </section>
+
+  <section id="about" class="about section about--mid">
+    <div class="about__text">
+      <h2 class="section__title">About Me</h2>
+      <p class="about__para">
+        I’m Asala Musallam, a Software Engineering student who’s passionate about learning how software is built and how it really works.
+        I enjoy learning through practice and seeing simple ideas turn into real, working projects.
+        I’m still at the beginning of my journey, but I’m eager to keep improving and gaining more experience with every project I work on.
+        For me, programming isn’t just a major—it’s a way of thinking and a challenge I genuinely enjoy.
+      </p>
+    </div>
+
+    <div class="neoncard container noselect">
+      <div class="canvas">
+        <div class="tr-1 tracker"></div><div class="tr-2 tracker"></div><div class="tr-3 tracker"></div>
+        <div class="tr-4 tracker"></div><div class="tr-5 tracker"></div>
+      </div>
+      <div id="card">
+        <div class="card-content">
+          <img class="card-bg" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTFtbjhlaXZ5cGNkN28xbzFkYnRzZGwyYmJ0YjJmbXE1NTNhNnBzNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" alt="Asala">
+          <h2 class="title">ASALA</h2>
+          <p id="prompt"></p>
+          <p class="subtitle">Software Engineer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills section">
+    <h2 class="section__title">Skills</h2>
+    <ul class="skills__list">
+      <li class="skills__item"><button class="btn">Java</button></li>
+      <li class="skills__item"><button class="btn">HTML</button></li>
+      <li class="skills__item"><button class="btn">CSS</button></li>
+      <li class="skills__item"><button class="btn">Python</button></li>
+      <li class="skills__item"><button class="btn">JavaScript</button></li>
+    </ul>
+
+    <div class="skills__meters">
+      <div class="skill">
+        <div class="skill__row"><span>Java</span><span>85%</span></div>
+        <div class="skill__bar"><div class="skill__fill" data-progress="85%"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill__row"><span>HTML/CSS</span><span>90%</span></div>
+        <div class="skill__bar"><div class="skill__fill" data-progress="90%"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill__row"><span>JavaScript</span><span>75%</span></div>
+        <div class="skill__bar"><div class="skill__fill" data-progress="75%"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill__row"><span>Python</span><span>70%</span></div>
+        <div class="skill__bar"><div class="skill__fill" data-progress="70%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects section">
+    <h2 class="section__title">Projects</h2>
+    <div class="project-container">
+      <article class="project-card">
+        <h3 class="project__title">Weather Web App</h3>
+        <p class="project__desc">Responsive weather app using API and JS.</p>
+      </article>
+      <article class="project-card">
+        <h3 class="project__title">Task Manager</h3>
+        <p class="project__desc">A Java-based desktop app for task management.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2 class="section__title">Contact</h2>
+    <p class="contact__tagline">Let’s build something great together.</p>
+    <ul class="contact__list">
+      <li>
+        <a class="contact__link" href="mailto:yourmail@example.com" aria-label="Gmail">
+          <img class="contact__icon" src="https://cdn2.iconfinder.com/data/icons/address-book-providers-in-colors/512/gmail-2-512.png" width="46" height="46" alt="Gmail">
+        </a>
+      </li>
+      <li>
+        <a class="contact__link" href="https://www.linkedin.com/in/assala-musallam-34a3a52b0/" aria-label="LinkedIn">
+          <img class="contact__icon" src="https://www.logo.wine/a/logo/LinkedIn/LinkedIn-Icon-Logo.wine.svg" width="46" height="46" alt="LinkedIn">
+        </a>
+      </li>
+      <li>
+        <a class="contact__link" href="https://www.instagram.com/" aria-label="Instagram">
+          <img class="contact__icon" src="https://img.freepik.com/premium-vector/instagram-vector-logo-icon-social-media-logotype_901408-392.jpg?w=740" width="46" height="46" alt="Instagram">
+        </a>
+      </li>
+    </ul>
+    <a class="contact__cta btn" href="mailto:yourmail@example.com">Email Me</a>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__text">&copy; 2025 Asala Musallam. All rights reserved.</p>
+    <p class="footer__text">HTML & CSS Portfolio</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('[data-background]').forEach(el=>{
+      const url = el.getAttribute('data-background');
+      el.style.backgroundImage = `url(${url})`;
+    });
+    const links = document.querySelectorAll('.nav__link');
+    const sections = [...document.querySelectorAll('section.section')];
+    const spy = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          links.forEach(a=>a.classList.remove('is-active'));
+          const id = '#'+e.target.id;
+          const current = document.querySelector(`.nav__link[href="${id}"]`);
+          if(current) current.classList.add('is-active');
+        }
+      });
+    }, { rootMargin:'-50% 0px -40% 0px', threshold:0 });
+    sections.forEach(s=>spy.observe(s));
+    const fills = document.querySelectorAll('.skill__fill');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          e.target.style.width = e.target.dataset.progress;
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    fills.forEach(f=>io.observe(f));
+  </script>
+</body>
+</html>
